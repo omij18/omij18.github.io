@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting...</title>
+  <script>
+    // Replace with your destination domain (no trailing slash)
+    const targetDomain = "https://omijmkp.com";
+
+    // Grab the current path, query parameters (?a=1), and hash (#section)
+    const path = window.location.pathname;
+    const search = window.location.search;
+    const hash = window.location.hash;
+
+    // Redirect immediately while preserving everything
+    window.location.replace(targetDomain + path + search + hash);
+  </script>
+  <!-- Fallback if JavaScript is disabled -->
+  <meta http-equiv="refresh" content="0; URL=https://omijmkp.com">
+  <link rel="canonical" href="https://omijmkp.com">
+</head>
+<body>
+  <p>Redirecting to <a href="https://omijmkp.com">https://omijmkp.com</a>...</p>
+</body>
+</html>
+
